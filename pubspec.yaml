@@ -18,5 +18,9 @@ dev_dependencies:
 flutter:
   uses-material-design: true
   assets:
-    - images/lake.jpg
+    - images/manta_lugar1.jpg
+    - images/manta_lugar2.jpg
+    - images/manta_lugar3.jpg
+    - images/manta_lugar4.jpg
+    - images/manta_lugar5.jpg
 
